@@ -1,1 +1,1 @@
-Este repositorio, usa codigos de: https://github.com/iptv-org/iptv-org.github.io creditos a iptv.org.github, sem eles, canais nao estariam aqui.
+notebook fraco da hp èèéèE´`eèèéÉ´DA H PèèèeÉÉ´´EèèeèèèèèèÈ``eèèèèÉÈÈ``e
